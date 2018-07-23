@@ -4,5 +4,5 @@ Have you ever needed to know the membership of a particular SAS group?  Or wante
 
 Well - there is now a third way!  The User Navigator for SAS® is an open source project for revealing information on SAS® Metadata Users, Groups, and Roles.  It is easy to use, easy to deploy, secured by SASLogon, and beautifully illustrates the power of SAS® for Enterprise application development.
 
-* (Deployment Instructions)[Deploy]
-* (Usage Instructions)[usage]
+* [Deployment Instructions](Deploy)
+* [Usage Instructions](usage)
