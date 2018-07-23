@@ -1,5 +1,3 @@
-# Usage Instructions
-
 The User Navigator is split into three parts:
 
 ## Users
