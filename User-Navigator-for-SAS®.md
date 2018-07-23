@@ -4,3 +4,5 @@ Well - there is now a third way!  The User Navigator for SAS® is an open source
 
 * [Deployment Instructions](Deployment)
 * [Usage Instructions](Usage)
+
+For more information, check out https://usernavigator.com
