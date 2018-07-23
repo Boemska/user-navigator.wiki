@@ -1,7 +1,3 @@
-[Home]
-
-# Deployment Steps
-
 There are five steps to getting the User Navigator up and running in your environment:
 
 ## 1 - Download the Source
